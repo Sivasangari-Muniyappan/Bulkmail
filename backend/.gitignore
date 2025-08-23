@@ -1,5 +1,5 @@
-node_modules
-build
-dist
+# Ignore node_modules and build folders
+**/node_modules
+/frontend/build
 .env
 .DS_Store
